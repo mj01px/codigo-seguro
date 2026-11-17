@@ -65,4 +65,5 @@ docs/             images for this README
 ## Authors
 
 **[Mauro Junior](https://github.com/mj01px)**, **[Pablo de Souza](https://github.com/1pablex)**, and **[Victor Teixeira](https://github.com/VTNz19)**<br>
+Advisor: **Prof. Lucas Santos da Silva**<br>
 Software Engineering, 8B Evening · Universidade de Mogi das Cruzes · 2026
